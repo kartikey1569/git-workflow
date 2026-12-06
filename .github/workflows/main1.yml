@@ -1,0 +1,13 @@
+name: myworkflow
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  firstjob:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: greetings
+      run: echo "this is the first workflow made by me"
