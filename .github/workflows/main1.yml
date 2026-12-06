@@ -10,4 +10,4 @@ jobs:
 
     steps:
       - name: greetings
-      run: echo "this is the first workflow made by me"
+        run: echo "this is the first workflow made by me"
